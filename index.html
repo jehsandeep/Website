@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina | Fine Dining</title>
+    <meta name="description" content="Experience culinary excellence at Lumina. Premium fine dining with a modern touch.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">LUMINA</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reservations" class="btn-reserve">Reservations</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>A Symphony of <span class="highlight">Flavors</span></h1>
+                <p>Discover an extraordinary dining experience where culinary art meets modern elegance.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#about" class="btn btn-secondary">Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container about-grid">
+                <div class="about-text scroll-animate">
+                    <h2>The <span class="highlight">Lumina</span> Experience</h2>
+                    <p class="subtitle">A brief demonstration of our philosophy</p>
+                    <p>At Lumina, we believe that dining is an art form. We blend classic techniques with modern innovation to create dishes that are as visually stunning as they are delicious. Our ingredients are sourced locally, ensuring the highest quality in every bite.</p>
+                    <ul class="features">
+                        <li>
+                            <span class="feature-icon">✨</span>
+                            <div>
+                                <h3>Curated Atmosphere</h3>
+                                <p>An ambiance designed to elevate your senses.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="feature-icon">🍷</span>
+                            <div>
+                                <h3>Expert Pairings</h3>
+                                <p>Sommelier-selected wines to perfectly complement your meal.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="about-visual scroll-animate">
+                    <!-- A decorative abstract element to represent the "demo" aspect -->
+                    <div class="glass-card demo-card">
+                        <div class="demo-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="demo-content">
+                            <h3>Live Booking Demo</h3>
+                            <div class="demo-field">
+                                <label>Date</label>
+                                <div class="mock-input">Tomorrow, 7:00 PM</div>
+                            </div>
+                            <div class="demo-field">
+                                <label>Guests</label>
+                                <div class="mock-input">2 People</div>
+                            </div>
+                            <button class="btn btn-primary full-width mock-click">Confirm Table</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu">
+            <div class="container">
+                <div class="section-header scroll-animate">
+                    <h2>Our <span class="highlight">Menu</span></h2>
+                    <p>A carefully crafted selection for the discerning palate.</p>
+                </div>
+                
+                <div class="menu-tabs scroll-animate">
+                    <button class="tab-btn active" data-tab="starters">Starters</button>
+                    <button class="tab-btn" data-tab="mains">Mains</button>
+                    <button class="tab-btn" data-tab="desserts">Desserts</button>
+                </div>
+
+                <div class="menu-content">
+                    <!-- Starters -->
+                    <div class="menu-grid active" id="starters">
+                        <div class="menu-card glass-card scroll-animate">
+                            <div class="card-image">
+                                <img src="assets/images/dish_1.png" alt="Seared Scallops">
+                                <div class="price">$24</div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Seared Hokkaido Scallops</h3>
+                                <p>Cauliflower purée, brown butter, micro-cilantro, and a hint of truffle.</p>
+                                <button class="btn-outline">Order Now</button>
+                            </div>
+                        </div>
+                        <div class="menu-card glass-card scroll-animate">
+                            <div class="card-image placeholder-img">
+                                <div class="price">$18</div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Wagyu Beef Tartare</h3>
+                                <p>Cured egg yolk, crispy shallots, and house-made brioche toast.</p>
+                                <button class="btn-outline">Order Now</button>
+                            </div>
+                        </div>
+                        <div class="menu-card glass-card scroll-animate">
+                            <div class="card-image placeholder-img">
+                                <div class="price">$16</div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Burrata & Heirloom Tomato</h3>
+                                <p>Aged balsamic, basil oil, and toasted pine nuts.</p>
+                                <button class="btn-outline">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mains -->
+                    <div class="menu-grid" id="mains">
+                        <div class="menu-card glass-card">
+                            <div class="card-image">
+                                <img src="assets/images/dish_2.png" alt="Wagyu Steak">
+                                <div class="price">$65</div>
+                            </div>
+                            <div class="card-content">
+                                <h3>A5 Wagyu Striploin</h3>
+                                <p>Charred asparagus, potato mille-feuille, and rich bordelaise sauce.</p>
+                                <button class="btn-outline">Order Now</button>
+                            </div>
+                        </div>
+                        <div class="menu-card glass-card">
+                            <div class="card-image placeholder-img">
+                                <div class="price">$42</div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Pan-Roasted Halibut</h3>
+                                <p>Saffron risotto, charred fennel, and lemon beurre blanc.</p>
+                                <button class="btn-outline">Order Now</button>
+                            </div>
+                        </div>
+                        <div class="menu-card glass-card">
+                            <div class="card-image placeholder-img">
+                                <div class="price">$38</div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Truffle Mushroom Risotto</h3>
+                                <p>Arborio rice, wild mushrooms, parmesan crisp, and fresh truffle shavings.</p>
+                                <button class="btn-outline">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Desserts -->
+                    <div class="menu-grid" id="desserts">
+                        <div class="menu-card glass-card">
+                            <div class="card-image">
+                                <img src="assets/images/dish_3.png" alt="Chocolate Lava Cake">
+                                <div class="price">$16</div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Valrhona Chocolate Lava</h3>
+                                <p>Molten center, raspberry coulis, 24k gold leaf, and vanilla bean gelato.</p>
+                                <button class="btn-outline">Order Now</button>
+                            </div>
+                        </div>
+                        <div class="menu-card glass-card">
+                            <div class="card-image placeholder-img">
+                                <div class="price">$14</div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Matcha Panna Cotta</h3>
+                                <p>Ceremonial grade matcha, black sesame crumble, and yuzu foam.</p>
+                                <button class="btn-outline">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>LUMINA</h2>
+                <p>Elevating the art of dining.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>123 Culinary Ave, Food City</p>
+                <p>contact@lumina.demo</p>
+                <p>+1 (555) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lumina Dining. Created for Demo Purposes.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
